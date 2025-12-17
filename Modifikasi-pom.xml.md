@@ -85,10 +85,17 @@ Setelah membuat direktori project di http://start.spring.io , langkah selanjutny
 			<artifactId>spring-boot-starter-security</artifactId>
 		</dependency>
 
-		<!-- Resource server JWT berbasis OAuth2 -->
+		<!-- KHUSUS PENGGUNA TOKEN: Resource server JWT berbasis OAuth2 -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-oauth2-resource-server</artifactId>
+		</dependency>
+
+		<!-- springdoc openapi ui -->
+		<dependency>
+			<groupId>org.springdoc</groupId>
+			<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+			<version>3.0.0</version>
 		</dependency>
 
 	</dependencies>
